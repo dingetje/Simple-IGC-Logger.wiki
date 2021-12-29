@@ -13,7 +13,7 @@ The LiPo battery of 3000 mAh is large enough for very long flights.
 <img src="https://github.com/dingetje/Simple-IGC-Logger/blob/1785e80d8c73b536c01e003369ec3df8c75859a3/images/2021-12-29%2018.45.55.jpg" width="40%" eight="40%" align="top">
 
 * In the upper left corner is the LiPo charger (micro USB)
-* Below that in the left hand side is the main Arduino AtMega2560 board
+* Below that in the left hand side is the main Arduino ATmega2560-16AU PRO MINI board
 * At the bottom the (large) 3000 mA LiPo battery
 * In the right hand side on the bottom is the micro SD interface
 * The 'dangling' component is the BMP280 air pressure sensor
