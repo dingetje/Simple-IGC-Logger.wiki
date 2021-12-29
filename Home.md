@@ -4,7 +4,7 @@ This IGC logger is a simple logger that can be used to log a sailplane flight on
 
 Because the G-record is written as soon as enough B-records are recorded, the file is always "valid", even in the case of power loss.
 
-The LiPo battery of 3000 mAh is large enough for very long flights.
+The Lithium-Ion battery of 3000 mAh is large enough for very long flights.
 
 ## A few photos of the prototype
 
@@ -14,7 +14,7 @@ The LiPo battery of 3000 mAh is large enough for very long flights.
 
 * In the upper left corner is the LiPo charger (micro USB)
 * Below that in the left hand side is the main Arduino ATmega2560-16AU PRO MINI board
-* At the bottom the (large) 3000 mA LiPo battery
+* At the bottom the (large) 3000 mA Lithium-Ion battery
 * In the right hand side on the bottom is the micro SD interface
 * The 'dangling' component is the BMP280 air pressure sensor
 * The other 'dangling' shrink wrapped component is a 3.7V -> 5V DC/DC step-up converter to power the Arduino board
