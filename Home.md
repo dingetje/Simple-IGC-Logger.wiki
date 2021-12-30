@@ -8,6 +8,19 @@ Because the G-record is written as soon as enough B-records are recorded, the fi
 
 The LiPo battery of 3000 mAh is large enough for very long flights.
 
+## BOM List
+* Arduino main board Mega 2560 PRO (Embed) CH340G/ATmega2560-16AU
+* BMP280 I2C air pressure and temperature sensor
+* Beitian BN-880Q GPS module (any NMEA compatible 3.7V TTL GPS module will do)
+* Micro SD interface board
+* FAT formatted SD card
+* Bright LED
+* 3000 mAh LiPo battery
+* Lipo charger via micro USB
+* 3.7V -> 5V DC/DC stepup converter
+* On/Off switch
+* Housing
+
 ## Configuration
 The logger has some settings that are controlled via a human readable INI file named 'config.ini' in the root of the SD card:
 
