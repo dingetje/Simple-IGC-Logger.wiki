@@ -48,13 +48,15 @@ The logger offers debug and status messages via the USB port that can be viewed 
 * The other 'dangling' shrink wrapped component is a 3.7V -> 5V DC/DC step-up converter to power the Arduino board
 * The GPS is a Beitian BN-880Q TTL GPS
 * Hard to see in these photos, there's a LED to show the state of the logger
+  * fast blink = no GPS lock
+  * slow blink = valid GPS 
 
 ## Housing
 The whole prototype fits in a box with dimensions 100 x 60 x 25 mm and weighs aprox. 130 gram.
 
 <img src="https://github.com/dingetje/Simple-IGC-Logger/blob/1785e80d8c73b536c01e003369ec3df8c75859a3/images/2021-12-29%2018.48.00.jpg"  width="40%" eight="40%" align="top">
 
-Typical use:
+## Typical use:
 1. fire up the box before the flight,
 1. wait until the LED shows it has a valid GPS lock, 
 1. place it in the side pocket in the cockpit, and 
