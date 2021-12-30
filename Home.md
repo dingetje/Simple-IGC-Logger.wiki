@@ -1,10 +1,38 @@
 # Welcome to the Simple-IGC-Logger wiki!
 
-This IGC logger is a simple logger that can be used to log a sailplane flight on an SD card. The logger has no display and is of a type switch-on and off after landing. The created IGC file will start logging as soon a "take off" is detected. This mechanism can be disabled too, so the logger will start logging as soon as it has a GPS fix.
+This IGC logger is a simple logger that can be used to log a sailplane flight on an SD card using the [IGC](https://xp-soaring.github.io/igc_file_format/igc_format_2008.html) logging format. 
+
+The logger has no display and is of a type switch-on before flight and switch-off after landing. The created IGC file will start logging as soon a "take off" is detected. This mechanism can be disabled too, so the logger will start logging as soon as it has a GPS fix.
 
 Because the G-record is written as soon as enough B-records are recorded, the file is always "valid", even in the case of power loss.
 
 The LiPo battery of 3000 mAh is large enough for very long flights.
+
+## Configuration
+The logger has some settings that are controlled via a human readable INI file named 'config.ini' in the root of the SD card:
+
+```
+; Simple IGC Logger configuration file
+[igcheader]
+Pilot=Jannes van der Wal
+CoPilot=John Doe
+Type=Duo Discus
+Registration=PH-1234
+CallSign=XX
+Class=Two Seater
+
+[gps]
+; baudrate of GPS, default is 9600 Bd
+Baudrate=38400
+Type=Beitian BN-880Q
+
+[config]
+liftoff_detection=true
+liftoff_threshold=1.5
+log_interval=2
+```
+
+The logger offers debug and status messages via the USB port that can be viewed using a serial terminal.
 
 ## A few photos of the prototype
 
@@ -26,4 +54,11 @@ The whole prototype fits in a box with dimensions 100 x 60 x 25 mm and weighs ap
 
 <img src="https://github.com/dingetje/Simple-IGC-Logger/blob/1785e80d8c73b536c01e003369ec3df8c75859a3/images/2021-12-29%2018.48.00.jpg"  width="40%" eight="40%" align="top">
 
-I typically fire up the box before the flight, wait until the LED shows it has a valid GPS lock, place it in the side pocket in the cockpit, and go fly. After landing switch if off. The latest flight is stored in a date stamped folder and unique IGC file on the SD card for upload to Weglide or the OLC.
+Typical use:
+1. fire up the box before the flight,
+1. wait until the LED shows it has a valid GPS lock, 
+1. place it in the side pocket in the cockpit, and 
+1. go fly. 
+1. After landing switch if off. 
+
+The latest flight is stored on the SD card in a date stamped folder 'YYYYMMDD' and unique IGC file named 'LGddd.IGC' (where ddd is controlled via a file named 'INDEX.TXT' in the root of the SD card) for upload/analysis/scoring on sites like Weglide or the OLC.
