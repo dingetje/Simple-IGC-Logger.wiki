@@ -63,6 +63,7 @@ The logger offers debug and status messages via the USB port that can be viewed 
 * Hard to see in these photos, there's a LED to show the state of the logger
   * fast blink = no GPS lock
   * slow blink = valid GPS 
+  * permanent on = SD card init failed
 
 ## Housing
 The whole prototype fits in a box with dimensions 100 x 60 x 25 mm and weighs aprox. 130 gram.
