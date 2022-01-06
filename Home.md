@@ -77,4 +77,5 @@ The whole prototype fits in a box with dimensions 100 x 60 x 25 mm and weighs ap
 1. go fly. 
 1. After landing switch if off. 
 
-The latest flight is stored on the SD card in a date stamped folder 'YYYYMMDD' and unique IGC file named 'LGddd.IGC' (where ddd is controlled via a file named 'INDEX.TXT' in the root of the SD card) for upload/analysis/scoring on sites like Weglide or the OLC.
+The latest flight is stored on the SD card in a date stamped folder 'YYYYMMDD' and unique IGC file named 'LGddd.IGC' (where ddd is controlled via a file named 'index.txt' in the root of the SD card) for upload/analysis/scoring on sites like Weglide or the OLC.
+If there's no file called 'index.txt' in the root of the SD at first run, then a new file will be created. This free running number was a first attempt to create unique IGC file names, but now the GPS date is used to create a new folder for each day.
